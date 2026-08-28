@@ -1,0 +1,35 @@
+# Raw source materials and exported project artifacts are intentionally excluded.
+*.docx
+*.pdf
+*.txt
+*.pptx
+*.mp4
+*.avi
+*.mov
+
+# TIA Portal / PLC project and source formats.
+*.ap14
+*.ap15
+*.ap16
+*.zap14
+*.zap15
+*.zap16
+*.s7p
+*.scl
+*.awl
+*.l5k
+*.l5x
+
+# Archives, local credentials, and temporary exports.
+*.zip
+*.7z
+*.rar
+*.bak
+*.tmp
+.env
+*.key
+*.pem
+
+# Unapproved group photo.
+/images/competition.jpg
+
